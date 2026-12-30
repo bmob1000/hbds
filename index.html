@@ -64,7 +64,7 @@ function show(html,next){
 }
 const step=(n,html,next)=>()=>{settle(n);show(html,next)};
 const final=()=>{finale=true;main=document.querySelector('main');settle(P.length);main.style.padding=(innerHeight>innerWidth?'33vh':'32vh')+' 18px';
- show('<h1 style="font-size:clamp(1.6rem,6.5vw,3rem)">Happy Birthday, Stuti Ji</h1><p>May this year bring you easy laughter, people who treat you gently, and everything you have been quietly wishing for. Stay as lovely as you are. 🎂</p>')};
+ show('<h1 style="font-size:clamp(1.6rem,6.5vw,3rem)">Happy Birthday..</h1><p>May this year bring you easy laughter, people who treat you gently, and everything you have been quietly wishing for. Stay as lovely as you are. 🎂</p>')};
 const p5=step(2,'<h2>kuchh narazgi hai to bata de</h2>',final);
 const p4=step(2,"<h2>I was thinking of getting you the world but apparently that's not on amazon 😂</h2><p>(Aur thoda aukat se bhi bahar ho jaata...)</p>",p5);
 const p3=step(2,'<h2>I want to be there for your good days, your bad days and all the ordinary days in between.</h2>',p4);
@@ -73,7 +73,7 @@ const line1=step(2,'<h2>You deserve all the happiness, love, success and beautif
 document.getElementById('go').onclick=e=>{
  e.target.remove();
  spinning=true;t0=performance.now();requestAnimationFrame(frame);
- page.innerHTML='<h1 class="fade">Happy Birthday</h1>';
+ page.innerHTML='<h1 class="fade">Happy Birthday, Stuti Ji..</h1>';
  const h=page.firstChild;h.getBoundingClientRect();h.classList.add('on');
  setTimeout(()=>{
   const b=document.createElement('button');b.className='btn fade';b.textContent='Yahan Par';
